@@ -1,0 +1,32 @@
+body {
+    background-color: #000; /* พื้นหลังสีดำ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden; /* ซ่อนส่วนที่เกินขอบจอ */
+}
+
+#heart-container {
+    position: relative;
+    width: 400px; /* ปรับขนาดความกว้างได้ */
+    height: 400px; /* ปรับขนาดความสูงได้ */
+}
+
+.heart-word {
+    position: absolute;
+    color: #ff69b4; /* สีชมพู */
+    font-size: 16px; /* ปรับขนาดตัวอักษรได้ */
+    font-weight: bold;
+    white-space: nowrap; /* ไม่ให้ตัวอักษรขึ้นบรรทัดใหม่ */
+    transform-origin: center;
+    animation: pulse 2s infinite ease-in-out;
+}
+
+/* @keyframes คือการสร้างแอนิเมชัน */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
